@@ -13,7 +13,7 @@ Study books, solved exercise sheets and exam dates for my first semester of the 
 | | [`Statistical_Theory_Exam_Days_Solved.pdf`](Statistical%20Theory/Statistical_Theory_Exam_Days_Solved.pdf) | 79 | Nine exam-style sets with full solutions |
 | Advanced R (MD 3) | [`Advanced_R_from_the_Ground_Up.pdf`](Advanced%20R%20Programming/Advanced_R_from_the_Ground_Up.pdf) | 197 | Lecture chapters 1.1–2.5, sheets 1–8, official solutions 3–7 compared, exam drills |
 | Data Science in Context (MD 4) | [`DSiC_Study_Book.pdf`](Data%20Science%20In%20Context/DSiC_Study_Book.pdf) | 56 | Buschfeld, Elmer, Koppers, Weihs and Mueller lectures; 84 multiple-choice questions; glossary |
-| Applied Bayesian Data Analysis (MD 7) | [`ABDA_from_Zero_Textbook.pdf`](Applied%20Bayesian%20Data%20Analysis/ABDA_from_Zero_Textbook.pdf) | 198 | Lecture decks 00–06, sheets 1–4, project and discussion guide |
+| Applied Bayesian Data Analysis (MD 7) | [`ABDA_from_Zero_Textbook.pdf`](Applied%20Bayesian%20Data%20Analysis/ABDA_from_Zero_Textbook.pdf) | 236 | Lecture decks 00–11, sheets 1–9 (official solutions 4–8 explained, sheet 9 solved), official project rules, 100 discussion questions |
 | Reading courses (Probability, Inference) | [`Probability_and_Inference_Reading_Courses_Textbook.pdf`](Reading%20Courses/Probability_and_Inference_Reading_Courses_Textbook.pdf) | 111 | Both reading courses; `Course Material/` has the Inference example exam and old exercises |
 | German A1 | [`Deutsch/`](Deutsch) | 13–19 each | Six daily lessons (Tag 1–6) |
 
@@ -34,6 +34,7 @@ Data Science In Context/
     Updates/
 Applied Bayesian Data Analysis/
     ABDA_from_Zero_Textbook.pdf
+    Updates/
     Recordings/          (Git LFS)
 Reading Courses/
     Probability_and_Inference_Reading_Courses_Textbook.pdf
@@ -53,6 +54,7 @@ Update files are named `YYYY-MM-DD_<what was added>.pdf`. The main books already
 | Sat 13 Feb 2027, 12:00 | Statistical Theory |
 | Fri 26 Feb 2027, 11:00 | Reading course Probability |
 | Tue 9 Mar 2027, 11:00 | Reading course Inference |
+| Sun 10 Jan 2027 | ABDA group registration (binding) |
 | Mon 15 Mar 2027 | ABDA project report due |
 
 The PDF has the rooms, resit dates and the ABDA project milestones (group registration 10 Jan, slides 31 Jan).
