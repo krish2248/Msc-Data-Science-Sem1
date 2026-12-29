@@ -49,12 +49,12 @@ Update files are named `YYYY-MM-DD_<what was added>.pdf`. The main books already
 
 | Date | Exam |
 |---|---|
+| Sun 10 Jan 2027 | ABDA group registration (binding) |
 | Tue 9 Feb 2027, 08:30 | Data Science in Context |
 | Thu 11 Feb 2027, 11:00 | Advanced R |
 | Sat 13 Feb 2027, 12:00 | Statistical Theory |
 | Fri 26 Feb 2027, 11:00 | Reading course Probability |
 | Tue 9 Mar 2027, 11:00 | Reading course Inference |
-| Sun 10 Jan 2027 | ABDA group registration (binding) |
 | Mon 15 Mar 2027 | ABDA project report due |
 
 The PDF has the rooms, resit dates and the ABDA project milestones (group registration 10 Jan, slides 31 Jan).
